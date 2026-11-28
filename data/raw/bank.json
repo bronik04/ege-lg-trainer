@@ -13285,6 +13285,2670 @@
     "correctOptionId": "2"
   },
   {
+    "id": "g19-03c3ed57",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "03c3ed57-260e-4f28-8f46-15d8b5c9319a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "两千零七十二万零八十",
+    "options": [
+      {
+        "id": "1",
+        "text": "20 720 800"
+      },
+      {
+        "id": "2",
+        "text": "27 020 080"
+      },
+      {
+        "id": "3",
+        "text": "20 720 080"
+      },
+      {
+        "id": "4",
+        "text": "20 720 008"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-0400c069",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "0400c069-88d1-419e-9db2-1c8f34ffa725",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六亿八千一百零四万三千零六十",
+    "options": [
+      {
+        "id": "1",
+        "text": "681 403 060"
+      },
+      {
+        "id": "2",
+        "text": "861 403 060"
+      },
+      {
+        "id": "3",
+        "text": "681 043 600"
+      },
+      {
+        "id": "4",
+        "text": "681 043 060"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-06061a0a",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "06061a0a-25a9-4757-af68-326601eea5bb",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九千一百零八万零五百六十",
+    "options": [
+      {
+        "id": "1",
+        "text": "90 180 560"
+      },
+      {
+        "id": "2",
+        "text": "91 080 560"
+      },
+      {
+        "id": "3",
+        "text": "91 080 650"
+      },
+      {
+        "id": "4",
+        "text": "91 085 060"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-06701112",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "06701112-49fe-480f-8c42-7e117bb030db",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一千五百零四万六千八百零五",
+    "options": [
+      {
+        "id": "1",
+        "text": "15 048 605"
+      },
+      {
+        "id": "2",
+        "text": "15 046 805"
+      },
+      {
+        "id": "3",
+        "text": "51 048 605"
+      },
+      {
+        "id": "4",
+        "text": "10 546 805"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-0973432b",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "0973432b-22dc-45ee-b802-4e78e349661d",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六亿二千四百三十八万五千零七",
+    "options": [
+      {
+        "id": "1",
+        "text": "624 380 507"
+      },
+      {
+        "id": "2",
+        "text": "623 485 007"
+      },
+      {
+        "id": "3",
+        "text": "624 385 007"
+      },
+      {
+        "id": "4",
+        "text": "602 443 007"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-1204c0f6",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "1204c0f6-d527-4066-9d90-13434569dff4",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九百二十八万零一百四十",
+    "options": [
+      {
+        "id": "1",
+        "text": "9 280 140"
+      },
+      {
+        "id": "2",
+        "text": "2 981 040"
+      },
+      {
+        "id": "3",
+        "text": "9 280 410"
+      },
+      {
+        "id": "4",
+        "text": "2 980 140"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-19f30195",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "19f30195-2063-4e82-ab9c-a007d698f50a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "二亿七千一百六十万零八十九",
+    "options": [
+      {
+        "id": "1",
+        "text": "217 600 809"
+      },
+      {
+        "id": "2",
+        "text": "271 600 089"
+      },
+      {
+        "id": "3",
+        "text": "217 600 089"
+      },
+      {
+        "id": "4",
+        "text": "207 160 089"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-1dddf145",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "1dddf145-11a0-4c7d-998f-4f2ca78ab66e",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八百一十万三千五百零六",
+    "options": [
+      {
+        "id": "1",
+        "text": "80 103 506"
+      },
+      {
+        "id": "2",
+        "text": "1 803 506"
+      },
+      {
+        "id": "3",
+        "text": "8 103 506"
+      },
+      {
+        "id": "4",
+        "text": "8 103 056"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-234e4c32",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "234e4c32-98c4-4546-a2fa-a94e81013fc1",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "二百九十四万零七十三",
+    "options": [
+      {
+        "id": "1",
+        "text": "2 940 730"
+      },
+      {
+        "id": "2",
+        "text": "9 240 073"
+      },
+      {
+        "id": "3",
+        "text": "2 940 073"
+      },
+      {
+        "id": "4",
+        "text": "9 240 703"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-2445ad7d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "2445ad7d-2222-4730-9ada-aede08335e9a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八百六十四万五千零三十二",
+    "options": [
+      {
+        "id": "1",
+        "text": "8 640 532"
+      },
+      {
+        "id": "2",
+        "text": "6 845 032"
+      },
+      {
+        "id": "3",
+        "text": "8 640 523"
+      },
+      {
+        "id": "4",
+        "text": "8 645 032"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-256ef4fa",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "256ef4fa-8694-4779-ae9c-8848b983171a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "二亿九千七百零四万三千五百八十六",
+    "options": [
+      {
+        "id": "1",
+        "text": "209 707 586"
+      },
+      {
+        "id": "2",
+        "text": "297 043 856"
+      },
+      {
+        "id": "3",
+        "text": "297 043 586"
+      },
+      {
+        "id": "4",
+        "text": "290 743 586"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-262afbec",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "262afbec-4c60-49a3-81b5-5176de3ada29",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四万八千零六十",
+    "options": [
+      {
+        "id": "1",
+        "text": "48 060"
+      },
+      {
+        "id": "2",
+        "text": "48 600"
+      },
+      {
+        "id": "3",
+        "text": "48 006"
+      },
+      {
+        "id": "4",
+        "text": "40 860"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-26b475ec",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "26b475ec-8266-4355-bc0b-4f46ee875615",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六十三万零四百二十五",
+    "options": [
+      {
+        "id": "1",
+        "text": "360 425"
+      },
+      {
+        "id": "2",
+        "text": "360 245"
+      },
+      {
+        "id": "3",
+        "text": "634 025"
+      },
+      {
+        "id": "4",
+        "text": "630 425"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-2738b6ad",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "2738b6ad-125c-44c2-9df9-18b8f5356167",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九亿零四十二万三千零八十",
+    "options": [
+      {
+        "id": "1",
+        "text": "900 423 800"
+      },
+      {
+        "id": "2",
+        "text": "900 423 080"
+      },
+      {
+        "id": "3",
+        "text": "900 423 008"
+      },
+      {
+        "id": "4",
+        "text": "900 432 008"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-2855f8ee",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "2855f8ee-167e-411a-b575-f9bda4306ae2",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三百六十二万零九百一十五",
+    "options": [
+      {
+        "id": "1",
+        "text": "3 620 915"
+      },
+      {
+        "id": "2",
+        "text": "3 629 015"
+      },
+      {
+        "id": "3",
+        "text": "3 260 915"
+      },
+      {
+        "id": "4",
+        "text": "3 629 051"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-28a3e445",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "28a3e445-e4b3-422a-9244-bd96a85d2d4c",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一亿零二十四万五千零七十八",
+    "options": [
+      {
+        "id": "1",
+        "text": "100 245 078"
+      },
+      {
+        "id": "2",
+        "text": "100 245 708"
+      },
+      {
+        "id": "3",
+        "text": "100 425 078"
+      },
+      {
+        "id": "4",
+        "text": "1 000 245 078"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-3582d79d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "3582d79d-a6dd-409f-9e55-6a683b41ad79",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一千零五万两千零九十",
+    "options": [
+      {
+        "id": "1",
+        "text": "10 502 090"
+      },
+      {
+        "id": "2",
+        "text": "10 052 090"
+      },
+      {
+        "id": "3",
+        "text": "10 052 900"
+      },
+      {
+        "id": "4",
+        "text": "10 050 290"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-39a4573d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "39a4573d-5e4c-4bd2-8c01-95aa139e15de",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三千零七十一万零八十九",
+    "options": [
+      {
+        "id": "1",
+        "text": "30 710 089"
+      },
+      {
+        "id": "2",
+        "text": "30 710 890"
+      },
+      {
+        "id": "3",
+        "text": "30 710 098"
+      },
+      {
+        "id": "4",
+        "text": "30 170 890"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-3a01b2cc",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "3a01b2cc-23a0-41fa-af86-5fb3b3c9f433",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九百四十二万零一十八",
+    "options": [
+      {
+        "id": "1",
+        "text": "9 420 180"
+      },
+      {
+        "id": "2",
+        "text": "9 240 018"
+      },
+      {
+        "id": "3",
+        "text": "9 420 081"
+      },
+      {
+        "id": "4",
+        "text": "9 420 018"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-3d9d3d0c",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "3d9d3d0c-30a5-4db0-a01f-528d9b3d61b8",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一千二百五十七万零八十六",
+    "options": [
+      {
+        "id": "1",
+        "text": "12 570 086"
+      },
+      {
+        "id": "2",
+        "text": "1 257 086"
+      },
+      {
+        "id": "3",
+        "text": "21 570 086"
+      },
+      {
+        "id": "4",
+        "text": "12 570 068"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-3eb7eeb9",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "3eb7eeb9-b36c-4a0a-8c15-e9cc8827fc21",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四百零二亿七千零三万五千零九",
+    "options": [
+      {
+        "id": "1",
+        "text": "42 070 035 009"
+      },
+      {
+        "id": "2",
+        "text": "40 270 305 009"
+      },
+      {
+        "id": "3",
+        "text": "40 270 035 009"
+      },
+      {
+        "id": "4",
+        "text": "40 270 030 509"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-3fd1cea6",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "3fd1cea6-8a2e-4b7d-a0df-88d8a84fb68e",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四千七百二十万六千零一十九",
+    "options": [
+      {
+        "id": "1",
+        "text": "47 206 091"
+      },
+      {
+        "id": "2",
+        "text": "42 706 019"
+      },
+      {
+        "id": "3",
+        "text": "4 726 019"
+      },
+      {
+        "id": "4",
+        "text": "47 206 019"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-45f30640",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "45f30640-3c62-4ddd-960c-a181637b1190",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七亿零六万九千零二十",
+    "options": [
+      {
+        "id": "1",
+        "text": "7 000 069 020"
+      },
+      {
+        "id": "2",
+        "text": "700 069 020"
+      },
+      {
+        "id": "3",
+        "text": "700 609 020"
+      },
+      {
+        "id": "4",
+        "text": "700 069 002"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-4c328d49",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "4c328d49-000d-461d-be86-728d56b6db86",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一千六百五十万零四百零七",
+    "options": [
+      {
+        "id": "1",
+        "text": "16 500 047"
+      },
+      {
+        "id": "2",
+        "text": "16 050 047"
+      },
+      {
+        "id": "3",
+        "text": "15 600 407"
+      },
+      {
+        "id": "4",
+        "text": "16 500 407"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-5565f7fb",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "5565f7fb-c47e-4bc7-abce-4b1f26f1bf0b",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "两千一百八十九万七千四百五十六",
+    "options": [
+      {
+        "id": "1",
+        "text": "2 196 456"
+      },
+      {
+        "id": "2",
+        "text": "21 897 465"
+      },
+      {
+        "id": "3",
+        "text": "12 897 456"
+      },
+      {
+        "id": "4",
+        "text": "21 897 456"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-55c36ddc",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "55c36ddc-209a-4839-9cb4-6a21180e3322",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六亿五千一百零七万零三十五",
+    "options": [
+      {
+        "id": "1",
+        "text": "651 070 035"
+      },
+      {
+        "id": "2",
+        "text": "651 070 350"
+      },
+      {
+        "id": "3",
+        "text": "650 170 035"
+      },
+      {
+        "id": "4",
+        "text": "6 051 070 035"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-645aca1c",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "645aca1c-bc2f-4f82-b405-442b7f3acbf4",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四千六百零八万二千零一十五",
+    "options": [
+      {
+        "id": "1",
+        "text": "4 610 015"
+      },
+      {
+        "id": "2",
+        "text": "64 082 015"
+      },
+      {
+        "id": "3",
+        "text": "46 082 015"
+      },
+      {
+        "id": "4",
+        "text": "46 082 105"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-64fb212f",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "64fb212f-864c-4f83-8d7b-285490ad181e",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七十一万四千六百八十三",
+    "options": [
+      {
+        "id": "1",
+        "text": "741 683"
+      },
+      {
+        "id": "2",
+        "text": "714 638"
+      },
+      {
+        "id": "3",
+        "text": "714 683"
+      },
+      {
+        "id": "4",
+        "text": "7 104 683"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-6b6c6ef0",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "6b6c6ef0-4ba6-4384-9979-cf2e9e5ac96a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五千二百零六万四千九百一十三",
+    "options": [
+      {
+        "id": "1",
+        "text": "52 064 913"
+      },
+      {
+        "id": "2",
+        "text": "52 064 193"
+      },
+      {
+        "id": "3",
+        "text": "5 210 913"
+      },
+      {
+        "id": "4",
+        "text": "50 264 913"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-71c229ea",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "71c229ea-029f-4ba9-b48b-c703d182cbe6",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "十二亿三千四百零五万八千零六",
+    "options": [
+      {
+        "id": "1",
+        "text": "1 234 058 060"
+      },
+      {
+        "id": "2",
+        "text": "1 230 458 006"
+      },
+      {
+        "id": "3",
+        "text": "10 234 058 006"
+      },
+      {
+        "id": "4",
+        "text": "1 234 058 006"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-778d85b6",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "778d85b6-e92e-44d3-9904-929aca84aa6f",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三百七十五万六千零九十四",
+    "options": [
+      {
+        "id": "1",
+        "text": "7 365 094"
+      },
+      {
+        "id": "2",
+        "text": "3 756 094"
+      },
+      {
+        "id": "3",
+        "text": "7 356 094"
+      },
+      {
+        "id": "4",
+        "text": "30 756 094"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-7a7ee06c",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "7a7ee06c-978f-420a-95da-6126a217fee9",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九亿三千零四十二万八千零五",
+    "options": [
+      {
+        "id": "1",
+        "text": "930 482 005"
+      },
+      {
+        "id": "2",
+        "text": "930 420 805"
+      },
+      {
+        "id": "3",
+        "text": "930 482 050"
+      },
+      {
+        "id": "4",
+        "text": "930 428 005"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-7a9ff341",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "7a9ff341-e5a3-4186-92ca-ff4cf53c63ca",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九万七千四百二十",
+    "options": [
+      {
+        "id": "1",
+        "text": "79 240"
+      },
+      {
+        "id": "2",
+        "text": "907 420"
+      },
+      {
+        "id": "3",
+        "text": "97 240"
+      },
+      {
+        "id": "4",
+        "text": "97 420"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-7bf8ccd3",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "7bf8ccd3-fc71-46ce-befa-4adbdddb8f17",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七十二万三千八百零六",
+    "options": [
+      {
+        "id": "1",
+        "text": "7 023 806"
+      },
+      {
+        "id": "2",
+        "text": "728 306"
+      },
+      {
+        "id": "3",
+        "text": "723 806"
+      },
+      {
+        "id": "4",
+        "text": "278 306"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-85a594f2",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "85a594f2-7419-4aaa-a50e-c2b4fcc33ec7",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六百四十万两千八百零五",
+    "options": [
+      {
+        "id": "1",
+        "text": "6 408 250"
+      },
+      {
+        "id": "2",
+        "text": "6 042 805"
+      },
+      {
+        "id": "3",
+        "text": "6 402 805"
+      },
+      {
+        "id": "4",
+        "text": "6 402 850"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-88c8d3b7",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "88c8d3b7-4676-42ba-ad3e-51869998718b",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八百零九万零七十四",
+    "options": [
+      {
+        "id": "1",
+        "text": "8 900 074"
+      },
+      {
+        "id": "2",
+        "text": "8 090 740"
+      },
+      {
+        "id": "3",
+        "text": "8 090 074"
+      },
+      {
+        "id": "4",
+        "text": "8 090 704"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-8a099257",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "8a099257-1bb3-48ca-80a7-5aeb26110ecc",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八千一百零三万零九百",
+    "options": [
+      {
+        "id": "1",
+        "text": "81 030 900"
+      },
+      {
+        "id": "2",
+        "text": "81 300 900"
+      },
+      {
+        "id": "3",
+        "text": "81 039 000"
+      },
+      {
+        "id": "4",
+        "text": "80 130 900"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-8a852fed",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "8a852fed-308f-462d-9c92-c6a1bf0597ee",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五十三万零二十七",
+    "options": [
+      {
+        "id": "1",
+        "text": "350 072"
+      },
+      {
+        "id": "2",
+        "text": "530 027"
+      },
+      {
+        "id": "3",
+        "text": "350 027"
+      },
+      {
+        "id": "4",
+        "text": "530 072"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-8d9a285a",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "8d9a285a-2b2d-4cb3-bef2-b9bbedb843a1",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七十六亿零一十九万零五百四十二",
+    "options": [
+      {
+        "id": "1",
+        "text": "7 600 190 542"
+      },
+      {
+        "id": "2",
+        "text": "7 600 195 042"
+      },
+      {
+        "id": "3",
+        "text": "6 700 190 542"
+      },
+      {
+        "id": "4",
+        "text": "7 601 090 542"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-9113e37e",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9113e37e-085a-4316-aaa9-e88168daa6eb",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四千八百零五万三千零二十六",
+    "options": [
+      {
+        "id": "1",
+        "text": "84 053 026"
+      },
+      {
+        "id": "2",
+        "text": "48 053 206"
+      },
+      {
+        "id": "3",
+        "text": "48 053 026"
+      },
+      {
+        "id": "4",
+        "text": "48 503 026"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-9361981f",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9361981f-d1a8-4859-b86b-20e3e76aef91",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五百零六万零七百",
+    "options": [
+      {
+        "id": "1",
+        "text": "5 060 700"
+      },
+      {
+        "id": "2",
+        "text": "560 700"
+      },
+      {
+        "id": "3",
+        "text": "5 006 070"
+      },
+      {
+        "id": "4",
+        "text": "5 060 070"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-9542b319",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9542b319-76eb-44ea-9bb4-31ac27df2e6e",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五千三百四十九万六千一百八十二",
+    "options": [
+      {
+        "id": "1",
+        "text": "53 496 182"
+      },
+      {
+        "id": "2",
+        "text": "53 496 812"
+      },
+      {
+        "id": "3",
+        "text": "53 946 182"
+      },
+      {
+        "id": "4",
+        "text": "35 496 182"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-9646c1f9",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9646c1f9-9070-4409-adfa-e32603403039",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三亿零一百九十四万零六百七十",
+    "options": [
+      {
+        "id": "1",
+        "text": "319 400 670"
+      },
+      {
+        "id": "2",
+        "text": "301 940 670"
+      },
+      {
+        "id": "3",
+        "text": "319 406 070"
+      },
+      {
+        "id": "4",
+        "text": "310 940 670"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-97c25645",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "97c25645-c356-44e9-85c2-cfaa73316d57",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三亿零五万零四十二",
+    "options": [
+      {
+        "id": "1",
+        "text": "300 500 042"
+      },
+      {
+        "id": "2",
+        "text": "300 050 402"
+      },
+      {
+        "id": "3",
+        "text": "305 000 042"
+      },
+      {
+        "id": "4",
+        "text": "300 050 042"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-9ad373b1",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9ad373b1-a3b6-4900-b706-1cb9023206f5",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三十一亿七千零四十万零二百六十",
+    "options": [
+      {
+        "id": "1",
+        "text": "1 370 400 260"
+      },
+      {
+        "id": "2",
+        "text": "3 107 400 260"
+      },
+      {
+        "id": "3",
+        "text": "1 370 402 600"
+      },
+      {
+        "id": "4",
+        "text": "3 170 400 260"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-9bc05f4d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "9bc05f4d-7d92-4350-b248-6ecff210a4c8",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一千零七十九万零五十三",
+    "options": [
+      {
+        "id": "1",
+        "text": "10 790 053"
+      },
+      {
+        "id": "2",
+        "text": "17 090 053"
+      },
+      {
+        "id": "3",
+        "text": "17 009 053"
+      },
+      {
+        "id": "4",
+        "text": "10 790 035"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-a1e0347a",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "a1e0347a-406c-485e-ba1d-1b5ce172d00a",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八千零四十万七千零六",
+    "options": [
+      {
+        "id": "1",
+        "text": "84 007 006"
+      },
+      {
+        "id": "2",
+        "text": "84 070 006"
+      },
+      {
+        "id": "3",
+        "text": "80 407 006"
+      },
+      {
+        "id": "4",
+        "text": "80 047 006"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-a27795bc",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "a27795bc-e47f-41de-93f5-124a63272ce9",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三千七百五十万零六百二十四",
+    "options": [
+      {
+        "id": "1",
+        "text": "37 500 264"
+      },
+      {
+        "id": "2",
+        "text": "37 500 624"
+      },
+      {
+        "id": "3",
+        "text": "37 050 264"
+      },
+      {
+        "id": "4",
+        "text": "73 500 624"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-a3087385",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "a3087385-f01c-427d-b844-7807d7fa70af",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七千四百一十六万两千零五十",
+    "options": [
+      {
+        "id": "1",
+        "text": "71 460 250"
+      },
+      {
+        "id": "2",
+        "text": "74 162 050"
+      },
+      {
+        "id": "3",
+        "text": "7 418 050"
+      },
+      {
+        "id": "4",
+        "text": "74 160 250"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-aba8376b",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "aba8376b-32c5-4ddd-9009-3495798a4824",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八十六万两千零五十",
+    "options": [
+      {
+        "id": "1",
+        "text": "682 050"
+      },
+      {
+        "id": "2",
+        "text": "862 050"
+      },
+      {
+        "id": "3",
+        "text": "862 005"
+      },
+      {
+        "id": "4",
+        "text": "682 500"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-b3338b0d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "b3338b0d-0e4f-473b-90fa-6465bfa6e058",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六千四百零八万零三百七十",
+    "options": [
+      {
+        "id": "1",
+        "text": "64 800 370"
+      },
+      {
+        "id": "2",
+        "text": "64 080 370"
+      },
+      {
+        "id": "3",
+        "text": "64 083 070"
+      },
+      {
+        "id": "4",
+        "text": "46 800 370"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-b99e4b01",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "b99e4b01-2b0c-48a6-a45e-5423c2fe0a5d",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "4"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八千三百五十一万零七百四十",
+    "options": [
+      {
+        "id": "1",
+        "text": "83 510 470"
+      },
+      {
+        "id": "2",
+        "text": "83 517 400"
+      },
+      {
+        "id": "3",
+        "text": "85 310 740"
+      },
+      {
+        "id": "4",
+        "text": "83 510 740"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-bc8e890d",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "bc8e890d-b662-4e72-89b4-d2648e1fe631",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "两千三百七十万六千四百五十八",
+    "options": [
+      {
+        "id": "1",
+        "text": "23 706 458"
+      },
+      {
+        "id": "2",
+        "text": "23 076 458"
+      },
+      {
+        "id": "3",
+        "text": "32 706 548"
+      },
+      {
+        "id": "4",
+        "text": "23 706 548"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-c1aa4fb0",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "c1aa4fb0-21ae-49f7-96ce-87a6b2c90276",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "二百一十三亿四千八百零九万零六十",
+    "options": [
+      {
+        "id": "1",
+        "text": "21 348 090 060"
+      },
+      {
+        "id": "2",
+        "text": "21 384 090 060"
+      },
+      {
+        "id": "3",
+        "text": "23 148 090 060"
+      },
+      {
+        "id": "4",
+        "text": "21 348 090 600"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-c273db68",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "c273db68-8a2f-49de-9511-2f4996c6c8f3",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四亿三千二百五十六万零七百零二",
+    "options": [
+      {
+        "id": "1",
+        "text": "432 567 002"
+      },
+      {
+        "id": "2",
+        "text": "432 650 702"
+      },
+      {
+        "id": "3",
+        "text": "432 560 702"
+      },
+      {
+        "id": "4",
+        "text": "403 256 702"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-c691f5ae",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "c691f5ae-3a1f-4226-b97f-44a23c99ef9c",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三亿零七十六万四千八百",
+    "options": [
+      {
+        "id": "1",
+        "text": "300 080 800"
+      },
+      {
+        "id": "2",
+        "text": "307 604 800"
+      },
+      {
+        "id": "3",
+        "text": "307 604 080"
+      },
+      {
+        "id": "4",
+        "text": "300 764 800"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-c996792a",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "c996792a-8e4b-445e-91b0-1223c21feb13",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "十八万七千二百三十五",
+    "options": [
+      {
+        "id": "1",
+        "text": "187 253"
+      },
+      {
+        "id": "2",
+        "text": "817 235"
+      },
+      {
+        "id": "3",
+        "text": "187 235"
+      },
+      {
+        "id": "4",
+        "text": "812 735"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-c998ea99",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "c998ea99-2ae7-410d-8aa6-cdcbe19e65a1",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五亿零二百零八万四千三百",
+    "options": [
+      {
+        "id": "1",
+        "text": "502 084 300"
+      },
+      {
+        "id": "2",
+        "text": "502 084 030"
+      },
+      {
+        "id": "3",
+        "text": "500 284 300"
+      },
+      {
+        "id": "4",
+        "text": "5 002 084 300"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-cc1bd0be",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "cc1bd0be-cbe7-49fb-9522-5d65f7075da3",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "三千零二十八万七千零一十六",
+    "options": [
+      {
+        "id": "1",
+        "text": "30 827 016"
+      },
+      {
+        "id": "2",
+        "text": "30 287 016"
+      },
+      {
+        "id": "3",
+        "text": "32 087 016"
+      },
+      {
+        "id": "4",
+        "text": "30 280 716"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-cc4615d4",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "cc4615d4-2b4d-4356-b502-299b0ee62e88",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五百三十万四千零九",
+    "options": [
+      {
+        "id": "1",
+        "text": "5 304 009"
+      },
+      {
+        "id": "2",
+        "text": "5 034 009"
+      },
+      {
+        "id": "3",
+        "text": "5 034 090"
+      },
+      {
+        "id": "4",
+        "text": "5 304 090"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-cfcc128b",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "cfcc128b-53c3-4f7d-8958-3dbb69b5f13f",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "四千九百零三万零六百一十",
+    "options": [
+      {
+        "id": "1",
+        "text": "49 300 610"
+      },
+      {
+        "id": "2",
+        "text": "49 030 610"
+      },
+      {
+        "id": "3",
+        "text": "49 030 601"
+      },
+      {
+        "id": "4",
+        "text": "49 003 601"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-d1d5d762",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "d1d5d762-a312-4ff3-be15-accdfd8f1a7d",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六千八百三十万零九",
+    "options": [
+      {
+        "id": "1",
+        "text": "68 300 090"
+      },
+      {
+        "id": "2",
+        "text": "68 030 009"
+      },
+      {
+        "id": "3",
+        "text": "68 300 009"
+      },
+      {
+        "id": "4",
+        "text": "63 800 090"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-d500adfe",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "d500adfe-e22e-4db4-b46c-08e709060ccc",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一亿零九十六万五千零二",
+    "options": [
+      {
+        "id": "1",
+        "text": "109 605 002"
+      },
+      {
+        "id": "2",
+        "text": "100 960 502"
+      },
+      {
+        "id": "3",
+        "text": "100 965 020"
+      },
+      {
+        "id": "4",
+        "text": "100 965 002"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-dd0ea659",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "dd0ea659-f7aa-4fbe-a5e3-907979e3b692",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "2"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七千零四十二万零三百五十",
+    "options": [
+      {
+        "id": "1",
+        "text": "74 020 350"
+      },
+      {
+        "id": "2",
+        "text": "70 420 530"
+      },
+      {
+        "id": "3",
+        "text": "70 420 350"
+      },
+      {
+        "id": "4",
+        "text": "70 240 350"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-dd582e00",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "dd582e00-6516-46ec-b519-461d255ee6f0",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "五亿零八百六十一万四千零二",
+    "options": [
+      {
+        "id": "1",
+        "text": "5 008 614 002"
+      },
+      {
+        "id": "2",
+        "text": "586 104 002"
+      },
+      {
+        "id": "3",
+        "text": "508 614 020"
+      },
+      {
+        "id": "4",
+        "text": "508 614 002"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-e04b37a4",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "e04b37a4-2ed6-4c99-9704-831c74257bcf",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八亿六千二百万五千一百零四",
+    "options": [
+      {
+        "id": "1",
+        "text": "860 205 104"
+      },
+      {
+        "id": "2",
+        "text": "8 062 005 104"
+      },
+      {
+        "id": "3",
+        "text": "862 005 104"
+      },
+      {
+        "id": "4",
+        "text": "862 005 014"
+      }
+    ],
+    "correctOptionId": "3"
+  },
+  {
+    "id": "g19-e083d5c6",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "e083d5c6-b9b9-4c4e-8be1-5cbbf0c3d8b9",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "九千一百六十万零四百零三",
+    "options": [
+      {
+        "id": "1",
+        "text": "91 600 403"
+      },
+      {
+        "id": "2",
+        "text": "91 060 403"
+      },
+      {
+        "id": "3",
+        "text": "91 604 003"
+      },
+      {
+        "id": "4",
+        "text": "91 600 430"
+      }
+    ],
+    "correctOptionId": "1"
+  },
+  {
+    "id": "g19-e50df881",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "e50df881-94ff-499f-a6a7-416b804923a7",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "3"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "六百零二万三千七百九十",
+    "options": [
+      {
+        "id": "1",
+        "text": "60 203 790"
+      },
+      {
+        "id": "2",
+        "text": "6 023 790"
+      },
+      {
+        "id": "3",
+        "text": "6 207 390"
+      },
+      {
+        "id": "4",
+        "text": "6 027 390"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-e8f7cc70",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "e8f7cc70-b9ee-4b54-ac20-7a6b8c6a0f07",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "十五亿零六百三十万零四百零七",
+    "options": [
+      {
+        "id": "1",
+        "text": "1 560 304 070"
+      },
+      {
+        "id": "2",
+        "text": "1 506 300 407"
+      },
+      {
+        "id": "3",
+        "text": "1 506 304 070"
+      },
+      {
+        "id": "4",
+        "text": "1 500 630 407"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-f13f6e70",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "f13f6e70-526c-4692-9d80-616da5f7b176",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "八千七百零二万四千三百零一",
+    "options": [
+      {
+        "id": "1",
+        "text": "87 204 301"
+      },
+      {
+        "id": "2",
+        "text": "87 024 301"
+      },
+      {
+        "id": "3",
+        "text": "87 042 301"
+      },
+      {
+        "id": "4",
+        "text": "78 204 301"
+      }
+    ],
+    "correctOptionId": "2"
+  },
+  {
+    "id": "g19-f7db49f1",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "f7db49f1-4125-4203-8ba1-006bd83d7e85",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "七亿三千零六万零八百五十",
+    "options": [
+      {
+        "id": "1",
+        "text": "730 600 850"
+      },
+      {
+        "id": "2",
+        "text": "730 068 050"
+      },
+      {
+        "id": "3",
+        "text": "730 060 805"
+      },
+      {
+        "id": "4",
+        "text": "730 060 850"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
+    "id": "g19-fba80341",
+    "taskNumber": 19,
+    "formatYear": 2026,
+    "origin": "generated",
+    "sourceRef": {
+      "bankId": "fba80341-73f9-4419-9380-c00ac33c9eb8",
+      "file": "sources/bank/export.json",
+      "collection": "скилл ege-chinese",
+      "specVersion": "ЕГЭ 2026",
+      "batch": "1"
+    },
+    "codifierCodes": [
+      "2.4.32"
+    ],
+    "prompt": "Укажите, какое числительное представлено в иероглифической записи.",
+    "stem": "一百零六万零八百二十",
+    "options": [
+      {
+        "id": "1",
+        "text": "1 006 820"
+      },
+      {
+        "id": "2",
+        "text": "1 068 020"
+      },
+      {
+        "id": "3",
+        "text": "1 068 002"
+      },
+      {
+        "id": "4",
+        "text": "1 060 820"
+      }
+    ],
+    "correctOptionId": "4"
+  },
+  {
     "id": "q19-181ee482",
     "taskNumber": 19,
     "formatYear": 2026,
